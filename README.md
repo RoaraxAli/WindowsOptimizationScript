@@ -4,6 +4,8 @@ PowerShell scripts to debloat Windows 10/11, cut background noise, and speed up 
 
 [Watch the 30s launch video](assets/launch.mp4)
 
+![Task Manager after optimization](assets/task-manager.png)
+
 ## Usage
 
 Run PowerShell as Administrator:
