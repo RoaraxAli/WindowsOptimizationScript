@@ -2,6 +2,8 @@
 
 PowerShell scripts to debloat Windows 10/11, cut background noise, and speed up boot times. Tested on a 1st-gen Core i3-550 with 8GB DDR3 RAM (10s boot, ~1GB idle RAM).
 
+[Watch the 30s launch video](assets/launch.mp4)
+
 ## Usage
 
 Run PowerShell as Administrator:
